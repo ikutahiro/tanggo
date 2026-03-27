@@ -150,7 +150,7 @@
             <p class="hero-description">단어를 저장하고, 읽고, 뜻을 익히고, 예문으로 복습하세요.</p>
 
             <div class="hero-actions">
-                <a href="/words" class="hero-button">단어 보러가기</a>
+                <a href="/packages" class="hero-button">단어 보러가기</a>
                 <a href="/words/create" class="hero-button">단어 등록하기</a>
             </div>
         </section>

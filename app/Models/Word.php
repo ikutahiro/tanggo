@@ -11,6 +11,7 @@ class Word extends Model
         'reading',
         'meaning',
         'example',
+        'level',
         'review_count',
     ];
 }
