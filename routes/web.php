@@ -4,6 +4,10 @@ use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\PackageController;
 use App\Http\Controllers\WordController;
 use App\Http\Controllers\HomeController; 
+use App\Http\Controllers\AnimationController; 
+
+#animation
+// Route::get('/ani', [AnimationController::class, 'index']);
 
 # home
 Route::get('/',[HomeController::class, 'index'] );
